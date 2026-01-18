@@ -1,0 +1,38 @@
+{
+  "name": "@irys/docs-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Irys documentation",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "irys",
+    "mcp",
+    "documentation",
+    "model-context-protocol"
+  ],
+  "author": "Irys",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "flexsearch": "^0.7.43",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "bin": {
+    "irys-docs-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
